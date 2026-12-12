@@ -1,0 +1,53 @@
+{
+  "week": "W02",
+  "deliverables": [
+    {
+      "path": "db/catalog/candidates.csv",
+      "sha256": "b697e024004d9ee13cfdbccfe8277c132b1c1e653177d069e8ebcf9d0a6f5217"
+    },
+    {
+      "path": "db/catalog/sources.csv",
+      "sha256": "376f284046904aa1e7a0ba49912ee3a625757d4d0f1fe878f0a4f1f644a20028"
+    },
+    {
+      "path": "db/catalog/reconciliation.csv",
+      "sha256": "936b3583c373672957732a9e9b0c7a3edd083d25c27511b07e20f649cd4d34b6"
+    },
+    {
+      "path": "db/catalog/unit_coverage.csv",
+      "sha256": "82f41ee87060910f5345b6bcec045c61fe8fea2ca4203d832a18258babd819f8"
+    },
+    {
+      "path": "db/catalog/ku_mapping.csv",
+      "sha256": "3d472a7cb38f00fc3653a3cf27ba70037e1c8d16e1ebbc0b0b2bd85385eef266"
+    },
+    {
+      "path": "db/catalog/support_matrix.csv",
+      "sha256": "084b9421d54923a19633279da5d2f507dbac5046c1cd0fa6c33ba962d2306db6"
+    },
+    {
+      "path": "data/raw/ku/ku_manifest.json",
+      "sha256": "3b92cac9b1a48388e10055c3a7797e2bde83669523e55f66cf97e7ca90f0b01e"
+    },
+    {
+      "path": "data/derived/ku_index.csv",
+      "sha256": "a214a8201c31213c56a338fd3de6ebbdf74a9b9e347b4ab51820fcd2f8c9ee39"
+    },
+    {
+      "path": "scripts/w02/build.py",
+      "sha256": "a7ba77e583fdf73e102fd75a58f70510cc4e79776403ce8f0bfa28d94f024a61"
+    },
+    {
+      "path": "scripts/w02/ku_map.py",
+      "sha256": "dbad5911707ec36c8bf78fdc82d1a19299bf3f17f7f52b0b1e1b8ba8b8e01f64"
+    },
+    {
+      "path": "reports/W02/report.md",
+      "sha256": "18b8f876a3015ee6e3ab59b6fe22be5ef27ede034be4638210743370a9ca3f56"
+    },
+    {
+      "path": "reports/W02/test_log.txt",
+      "sha256": "64519aa28d1284ee13a254cf9fd89e227efcf2676ec8e544425c25eadc732d8d"
+    }
+  ]
+}

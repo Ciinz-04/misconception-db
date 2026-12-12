@@ -1,0 +1,15 @@
+W01 test log
+執行時間：2026-12-12（本機 Mac）
+指令：uv run pytest tests/unit/test_smoke.py -q
+結束碼：0
+測試數：4
+結果：4 passed in 0.36s
+失敗項：無
+
+第二環境：/tmp/clean-env/bin/python -m pytest tests/unit/test_smoke.py -q
+結束碼：0
+測試數：4
+結果：4 passed in 3.34s
+失敗項：無
+
+環境：macOS 27.0、Apple M1／8 GB、Python 3.12.15、sympy 1.14.0、pydantic 2.50.1、pytest 9.1.1、hypothesis 6.173.2、repo e328db2

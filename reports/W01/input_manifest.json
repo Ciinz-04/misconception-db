@@ -1,0 +1,17 @@
+{
+  "week": "W01",
+  "inputs": [
+    {
+      "path": "pyproject.toml",
+      "note": "既有 uv 設定"
+    },
+    {
+      "path": "uv.lock",
+      "note": "既有"
+    },
+    {
+      "path": "Task4_Detailed_Weekly_Work_Plan_ZH_20261127.pdf",
+      "note": "計畫（不放 repo）"
+    }
+  ]
+}

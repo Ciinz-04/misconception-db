@@ -1,0 +1,14 @@
+{
+  "week": "W02",
+  "inputs": [
+    {
+      "path": "sources/unit_notes/P1.2_單元論文紀錄.xlsx",
+      "sha256": "05323082ba8551be7d537b42eacdc19b4ba4f474ce435ebef554a9febd1621e0",
+      "note": "P1.2 紀錄表（repo 版）"
+    },
+    {
+      "path": "data/raw/ku/ku_v2/",
+      "note": "第二位提供的 KU v2，SHA256 見 ku_manifest.json"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 [project]
 name = "misconception-db"
 version = "0.1.0"
-description = "K7–K9 數學迷思概念資料庫"
+description = "數學錯題家教 App 的迷思診斷與兩題練習選題"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "sympy",
@@ -10,10 +10,11 @@ dependencies = [
     "langfuse",
     "google-genai>=2.30.1",
     "openinference-instrumentation-google-genai>=1.4.13",
+    "pydantic",
 ]
 
 [dependency-groups]
-dev = ["pytest"]
+dev = ["pytest", "hypothesis"]
 
 [tool.uv]
 python-preference = "only-managed"

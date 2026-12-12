@@ -1,0 +1,44 @@
+{
+  "ku_version": "ku_v2",
+  "received": "2026-12-12",
+  "provider": "第二位同學",
+  "n_ku": 165,
+  "files": [
+    {
+      "file": "A.json",
+      "sha256": "6fa51565f72870974b2ea2b32d618fa3354d8f9718fb53a902269b957434061e",
+      "n_ku": 32
+    },
+    {
+      "file": "D.json",
+      "sha256": "e226c56b3bbc5c222f30c233b6ce698d7f88cf3ec165168d397830dd4126cf1e",
+      "n_ku": 14
+    },
+    {
+      "file": "F.json",
+      "sha256": "15f5d04a2ad61e0c1560d958e96a17db768adc6d7e3c6ee918a1352f41b20bd6",
+      "n_ku": 7
+    },
+    {
+      "file": "G.json",
+      "sha256": "5383420283dd09a4affda8ada8b30803b85145e7265b3cfb8ac60af75b82cb92",
+      "n_ku": 2
+    },
+    {
+      "file": "N.json",
+      "sha256": "b587717cb988b574f8ae4bb480013e69c6592a453ac3cf193249a84de15a0de4",
+      "n_ku": 44
+    },
+    {
+      "file": "S.json",
+      "sha256": "e0cd7dc8baa5d817b450d331b9239d81d317ba81930f545a0073a01bdbe3eaa6",
+      "n_ku": 64
+    },
+    {
+      "file": "elementary.json",
+      "sha256": "b83dd999b2dbab14b7ee182cc82b8f183fcdaaba576e093ad7ad97db97eae042",
+      "n_ku": 2
+    }
+  ],
+  "note": "原檔照收，不改內容、不自創正式 ID；檔內沒有版本欄，以資料夾名 ku_v2 加 SHA256 識別版本。"
+}

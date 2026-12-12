@@ -1,0 +1,29 @@
+{
+  "week": "W01",
+  "deliverables": [
+    {
+      "path": "tests/unit/test_smoke.py",
+      "sha256": "4c6e40203a43deac987609b9f701153d9636edaf7d3d27db1ecd1417aa309730"
+    },
+    {
+      "path": "docs/environment.md",
+      "sha256": "583d82ef58b108d4f4157c8fc9ce9b2ee0df79b2f7e1afa80fe791366ba69e43"
+    },
+    {
+      "path": "docs/scope.md",
+      "sha256": "6eb5a91a88fdf088ce415289b5e2dd8a0b46162cb7d1e0a6413e47cf43e1ad6e"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "b0459fa7efc43e526b47898ee760f7951bf7788e1f61a3ce49b5a3dced21d8f3"
+    },
+    {
+      "path": "reports/W01/report.md",
+      "sha256": "0bac2d4114db7e2fb106aac1d266914ecb54f178298efa7c3c61d430a82152b7"
+    },
+    {
+      "path": "reports/W01/test_log.txt",
+      "sha256": "d6395911d7e65a36f85dfa657556064202ff1868e9ec89e8c7c3f7294c0deec1"
+    }
+  ]
+}
