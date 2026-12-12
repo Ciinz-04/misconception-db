@@ -1,0 +1,14 @@
+{
+  "event_id": "EV-0003",
+  "learner_id": "L-001",
+  "question_id": "Q-114-02",
+  "attempt_id": "AT-0003",
+  "batch_id": "B-0001",
+  "timestamp": "2026-12-13T10:15:00+08:00",
+  "submission_status": "missing",
+  "raw_lines": [],
+  "quality": null,
+  "hint_seen": false,
+  "answer_seen": false,
+  "parent_attempt_id": null
+}

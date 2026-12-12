@@ -1,0 +1,9 @@
+W03 test log
+雲端預跑：2026-12-13，jsonschema 4.26.0，以相同測試邏輯執行 tests/contracts/test_schemas.py
+結果：79 passed, 0 failed
+本機正式執行：
+指令：uv run pytest tests -q
+執行時間：2026-12-13（本機 Mac，Python 3.12.15）
+結束碼：0
+結果：83 passed in 1.56s（smoke 4 項＋契約 79 項）
+失敗項：無

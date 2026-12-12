@@ -1,0 +1,32 @@
+{
+  "rule_id": "EQ-07b",
+  "version": "0.1.0",
+  "description": "括號前是負號，只要改第一項的符號",
+  "source_refs": [
+    "TH01",
+    "TH02",
+    "TH19",
+    "CAP114_02"
+  ],
+  "category": "T1",
+  "secondary_category": null,
+  "trigger_spec": {
+    "description": "括號前是負號，且括號內有兩項以上、第二項不為 0"
+  },
+  "counterexamples": [
+    {
+      "input": "-(x)",
+      "why_not_triggered": "括號內只有一項"
+    },
+    {
+      "input": "-(x+0)",
+      "why_not_triggered": "第二項為 0，錯答等於正解"
+    }
+  ],
+  "support_status": "executable",
+  "ku_refs": [
+    "A-7-1-4",
+    "N-7-4-3",
+    "A-8-3-1"
+  ]
+}

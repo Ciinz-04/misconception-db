@@ -1,0 +1,10 @@
+{
+  "instance_id": "N-7-4-3#EQ-07b",
+  "ku_id": "N-7-4-3",
+  "ku_version": "ku_v2",
+  "rule_id": "EQ-07b",
+  "rule_version": "0.1.0",
+  "step_desc": "去括號（數的計算）",
+  "step_id": "step-remove-parentheses",
+  "validation_ref": null
+}

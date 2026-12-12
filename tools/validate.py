@@ -1,24 +1,26 @@
-"""檢查 JSON 檔是否符合 schemas/ 裡的規格（P2.4 Q-1 檢查的雛形）。
+"""檢查 JSON 檔是否符合 schemas/ 的契約。
 
-用法：python tools/validate.py            # 檢查 examples/ 的三個範例
-      python tools/validate.py 檔案.json 規格名稱   # 例：python tools/validate.py catalog/MC-ALG-003.json misconception
+用法：python tools/validate.py                  # 檢查 tests/contracts/examples 的所有有效例
+      python tools/validate.py 檔案.json 契約名稱   # 例：python tools/validate.py a.json attempt
 """
 import json, sys
 from pathlib import Path
-from jsonschema import Draft202012Validator
 
 root = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(root))
+from engine.contracts import validate  # noqa: E402
+
+
 def check(path, kind):
-    schema = json.load(open(root / "schemas" / f"{kind}.schema.json", encoding="utf-8"))
-    data = json.load(open(path, encoding="utf-8"))
-    errs = sorted(Draft202012Validator(schema).iter_errors(data), key=lambda e: list(e.path))
-    for e in errs:
-        print(f"  ✗ {path}：{'/'.join(map(str, e.path)) or '(根)'}：{e.message}")
-    print(("✓ " if not errs else "✗ ") + f"{path}（{kind}）")
-    return not errs
+    issues = validate(kind, json.loads(Path(path).read_text(encoding="utf-8")))
+    for i in issues:
+        print(f"  ✗ {path}：{i.path or '(根)'}：{i.validator}：{i.message}")
+    print(("✓ " if not issues else "✗ ") + f"{path}（{kind}）")
+    return not issues
+
 
 if len(sys.argv) == 3:
     ok = check(sys.argv[1], sys.argv[2])
 else:
-    ok = all(check(root / "examples" / f"{k}.example.json", k) for k in ["misconception", "mc_instance", "item_template"])
+    ok = all([check(p, p.parent.name) for p in sorted((root / "tests/contracts/examples").glob("*/valid_*.json"))])
 sys.exit(0 if ok else 1)

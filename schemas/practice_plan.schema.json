@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "misconception-db/schemas/practice_plan/0.1.0",
+  "title": "兩題練習計畫",
+  "x-contract-version": "0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "plan_id",
+    "source_diagnosis_id",
+    "mode",
+    "budget",
+    "pool_version",
+    "items",
+    "fallback_reason",
+    "deadline"
+  ],
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "source_diagnosis_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "mode": {
+      "enum": [
+        "TARGETED",
+        "MIXED",
+        "KU_ONLY",
+        "FALLBACK_TEACHING"
+      ]
+    },
+    "budget": {
+      "const": 2
+    },
+    "pool_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "items": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "source",
+          "origin",
+          "template_id",
+          "validation_ref"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+          },
+          "source": {
+            "enum": [
+              "targeted",
+              "ordinary"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "shared",
+              "local"
+            ]
+          },
+          "template_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+          },
+          "target_rule_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(MC-(NUM|ALG|FUN|COO|GEO|STA|PRB|TRN)-\\d{3}|[A-Z]{2,3}-\\d{2}[a-z]?)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "validation_ref": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+          }
+        }
+      }
+    },
+    "fallback_reason": {
+      "enum": [
+        null,
+        "ONE_TARGETED_VALID",
+        "NO_TARGETED_VALID",
+        "NO_VALID_PAIR",
+        "TIMEOUT",
+        "KU_UNKNOWN"
+      ]
+    },
+    "deadline": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "TARGETED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "fallback_reason": {
+            "const": null
+          },
+          "items": {
+            "minItems": 2,
+            "items": {
+              "properties": {
+                "source": {
+                  "const": "targeted"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "MIXED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "fallback_reason": {
+            "const": "ONE_TARGETED_VALID"
+          },
+          "items": {
+            "minItems": 2,
+            "contains": {
+              "properties": {
+                "source": {
+                  "const": "targeted"
+                }
+              }
+            },
+            "minContains": 1,
+            "maxContains": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "KU_ONLY"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "fallback_reason": {
+            "enum": [
+              null,
+              "NO_TARGETED_VALID",
+              "TIMEOUT"
+            ]
+          },
+          "items": {
+            "minItems": 2,
+            "items": {
+              "properties": {
+                "source": {
+                  "const": "ordinary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "FALLBACK_TEACHING"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "items": {
+            "maxItems": 0
+          },
+          "fallback_reason": {
+            "enum": [
+              "NO_VALID_PAIR",
+              "TIMEOUT",
+              "KU_UNKNOWN"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

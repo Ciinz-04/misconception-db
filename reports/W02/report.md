@@ -1,6 +1,6 @@
 # W02 核對候選與來源
 
-狀態：進行中（KU 對應待研究生審定）
+狀態：進行中（KU 對應已審定；5 篇論文資料、會考 CSV、P2.1 老師覆核待完成）
 
 ## 完成的工作與證據
 
@@ -8,16 +8,16 @@
 |---|---|---|
 | 1 | 30 篇論文與 5 題會考建成來源表 | `db/catalog/sources.csv`（35 筆；5 篇作者或年份待補，標 `pending_source`） |
 | 2 | 121 條候選原文完整匯入，保留舊 ID 與原分類 | `db/catalog/candidates.csv` |
-| 3 | 121 與 118 的差異帳：拆分 10 條（+10）、合併 12 條（−12）、需補資料 1 條（−1），淨 −3 | `db/catalog/reconciliation.csv` |
+| 3 | 121 與目錄的差異帳：11/19 拆分 10 條、合併 12 條、需補資料 1 條（121 → 118）；12/13 審 KU 時再拆 PM-06、PM-07（118 → 120） | `db/catalog/reconciliation.csv` |
 | 4 | P2.1 試分類 20 條的分類理由與老師覆核欄 | 沿用 `P2.1_種子迷思試分類20條.xlsx`，待老師回覆 |
 | 5 | 會考題與選答百分比分開存，標註不是個人診斷標準 | 會考誘答紀錄保留在 `sources/exam_notes/`；`sources.csv` 只記題號 |
 | 6 | 19 個有條目單元與 10 個無條目單元 | `db/catalog/unit_coverage.csv` |
 | 加做 | KU v2 匯入（165 個）並記 SHA256 | `data/raw/ku/ku_manifest.json`、`data/derived/ku_index.csv` |
-| 加做 | 118 條目錄對應到 KU v2 的初稿：109 條對上、9 條國小先備對不上 | `db/catalog/ku_mapping.csv`（`review_status=draft`） |
+| 加做 | 120 條目錄對應到 KU v2，研究生已逐條審定：110 條對上（166 列，primary 110、secondary 46），10 條對不上（9 條國小先備、SM-01 視覺判斷） | `db/catalog/ku_mapping.csv`（全部 `reviewed`）；審定過程見 `scripts/w02/apply_review_20261213*.py` |
 
 ## 測試
 
-本地測試：計數核對在產生腳本內以 assert 檢查（121、131、118、淨 −3、KU 165、每條目錄都有對應或標 unmapped）。模擬整合：無。真實整合：無。
+本地測試：計數核對在產生與審定腳本內以 assert 檢查（121 候選、目錄 120、差異帳淨 −1、KU 165、ku_id 都存在、每條對上的迷思剛好一個 primary、全部 reviewed）。模擬整合：無。真實整合：無。
 
 ## 工時
 
@@ -28,14 +28,13 @@
 | 階段 | 數量 |
 |---|---|
 | 候選（candidates） | 121 |
-| 目錄候選（catalog_candidate） | 118 |
+| 目錄候選（catalog_candidate） | 120 |
 | 已審核描述（reviewed_description） | 0 |
 | 可執行（executable） | 0 |
 | 已驗證（validated） | 0 |
 
 ## 未完成、依賴與下一步
 
-- 研究生逐條審 `ku_mapping.csv`，把 `review_status` 改成 `reviewed`。
 - 5 篇論文補作者、年份（TH02、TH06、TH13、TH15、TH19）。
 - 會考誘答紀錄轉成 CSV（目前是 xlsx），選答百分比欄標 `aggregate_only`。
 - 下一步 W03：六種 Schema 與契約測試。

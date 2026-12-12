@@ -1,0 +1,17 @@
+{
+  "diagnosis_id": "DG-0003",
+  "source_event_id": "EV-0009",
+  "ku_id": null,
+  "ku_version": null,
+  "catalog_version": "0.1.0",
+  "parser_version": "0.1.0",
+  "evidence_status": "UNRESOLVED",
+  "candidate_ids": [],
+  "matches": [],
+  "counterevidence": [],
+  "reason_codes": [
+    "UNRESOLVED_KU"
+  ],
+  "score": null,
+  "probability": null
+}

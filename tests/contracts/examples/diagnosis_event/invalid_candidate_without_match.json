@@ -1,0 +1,19 @@
+{
+  "diagnosis_id": "DG-0001",
+  "source_event_id": "EV-0001",
+  "ku_id": "A-8-3-1",
+  "ku_version": "ku_v2",
+  "catalog_version": "0.1.0",
+  "parser_version": "0.1.0",
+  "evidence_status": "CANDIDATE",
+  "candidate_ids": [
+    "EQ-07b"
+  ],
+  "matches": [],
+  "counterevidence": [],
+  "reason_codes": [
+    "SINGLE_RELIABLE_MATCH"
+  ],
+  "score": null,
+  "probability": null
+}

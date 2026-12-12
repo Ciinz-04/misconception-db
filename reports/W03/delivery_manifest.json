@@ -1,0 +1,78 @@
+{
+  "week": "W03",
+  "n_examples": 63,
+  "deliverables": [
+    {
+      "path": "schemas/attempt.schema.json",
+      "sha256": "ebe1ee5a33043cd2fb5b57e439487839fa8e3a7b0a01ea7fc5bde81b620705b6"
+    },
+    {
+      "path": "schemas/diagnosis_event.schema.json",
+      "sha256": "767dbed53afd76ea2347cad9e9031119655f9508dc99620fb68bb04620992275"
+    },
+    {
+      "path": "schemas/item_template.schema.json",
+      "sha256": "cbdbf8a13c4ba6edc50f58a3674aa8f7d41236d15a8c6b577a524043e867b793"
+    },
+    {
+      "path": "schemas/mc_instance.schema.json",
+      "sha256": "e2ac8578250a9b3b0b439b7c1049973105d136ad04a5975ef823059ccded1504"
+    },
+    {
+      "path": "schemas/misconception.schema.json",
+      "sha256": "0710b755f84fce086c3e5b9aafc709abbf882e70703c22a46f31ac01bf9212ac"
+    },
+    {
+      "path": "schemas/practice_plan.schema.json",
+      "sha256": "b29862477360e3d2f8bd254252308a252bb827f38f4a07ca8ed8415e3456eb80"
+    },
+    {
+      "path": "schemas/README.md",
+      "sha256": "b15a5e48fd652d8befd5a12d9cc7cbe2c5e124477f0a9db94f202293de4d960a"
+    },
+    {
+      "path": "engine/contracts.py",
+      "sha256": "cd33138fc196e83f65ff112ab81d6a23d5a074c05650d87e33c936ec5ab7d2e3"
+    },
+    {
+      "path": "tests/contracts/test_schemas.py",
+      "sha256": "248b399fe40014cdbca7c33062d17677c3925b22cef090d93d0c0ceaf29fdd40"
+    },
+    {
+      "path": "tests/contracts/examples/expected.json",
+      "sha256": "c61c08b6fc38921be2344fc967e512dd788dc259d92091ffa726f928275d62d2"
+    },
+    {
+      "path": "docs/integration.md",
+      "sha256": "4a59b47a1675896d766b78796b44533c0a34af2eaafac549fda3fac06124f70e"
+    },
+    {
+      "path": "tools/validate.py",
+      "sha256": "ed24b10094e33d187eb33af6744c287756b5927b94a188983feeaa37fc6043d6"
+    },
+    {
+      "path": "scripts/w03/gen_schemas.py",
+      "sha256": "bebf644e66046d936c8a35c80afaf437cf29c0df5c02d4908b7bfe0f5edf8364"
+    },
+    {
+      "path": "scripts/w03/gen_examples.py",
+      "sha256": "d676617569016c41a9fdee50ff4dd6e470ab57ad9aab9d814d3db3993b891f0c"
+    },
+    {
+      "path": "scripts/w03/cap_csv.py",
+      "sha256": "ab3678f5ff976c4693d162db637b7f1d97b8bd37cdb124c6ea76915b3fac8d28"
+    },
+    {
+      "path": "sources/cap_exam/cap_distractors_111-115_linear_eq.csv",
+      "sha256": "aee8fe84deeee6af6d7842cdfc4a95538d3f21a7ca9cb59e5757cfdbdc4f6b5c"
+    },
+    {
+      "path": "reports/W03/report.md",
+      "sha256": "98d71e3bde7c6106a0e70989eea89691835fe4f82030a0fe80dda9e05dcc0a19"
+    },
+    {
+      "path": "reports/W03/test_log.txt",
+      "sha256": "d8e28e6434f332289a6595d916928de3d8bdebc702ac39da887c23dbc7a5f669"
+    }
+  ]
+}

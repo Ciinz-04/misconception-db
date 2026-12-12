@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "misconception-db/schemas/diagnosis_event/0.1.0",
+  "title": "診斷事件",
+  "x-contract-version": "0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "diagnosis_id",
+    "source_event_id",
+    "ku_id",
+    "ku_version",
+    "catalog_version",
+    "parser_version",
+    "evidence_status",
+    "candidate_ids",
+    "matches",
+    "counterevidence",
+    "reason_codes",
+    "score",
+    "probability"
+  ],
+  "properties": {
+    "diagnosis_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "source_event_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "ku_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[NASDFG]-\\d-\\d{1,2}-\\d{1,2}$"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "KU 不明時為 null，不自創 ID"
+    },
+    "ku_version": {
+      "anyOf": [
+        {
+          "enum": [
+            "ku_v2"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "parser_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "evidence_status": {
+      "enum": [
+        "INSUFFICIENT",
+        "UNRESOLVED",
+        "CANDIDATE",
+        "SUPPORTED",
+        "NO_ERROR_OBSERVED"
+      ]
+    },
+    "candidate_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(MC-(NUM|ALG|FUN|COO|GEO|STA|PRB|TRN)-\\d{3}|[A-Z]{2,3}-\\d{2}[a-z]?)$"
+      },
+      "uniqueItems": true
+    },
+    "matches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "rule_version",
+          "transition_index",
+          "match_type"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string",
+            "pattern": "^(MC-(NUM|ALG|FUN|COO|GEO|STA|PRB|TRN)-\\d{3}|[A-Z]{2,3}-\\d{2}[a-z]?)$"
+          },
+          "rule_version": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+          },
+          "transition_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "match_type": {
+            "enum": [
+              "step",
+              "final_only"
+            ]
+          }
+        }
+      }
+    },
+    "counterevidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "source_event_id"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string",
+            "pattern": "^(MC-(NUM|ALG|FUN|COO|GEO|STA|PRB|TRN)-\\d{3}|[A-Z]{2,3}-\\d{2}[a-z]?)$"
+          },
+          "source_event_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+          }
+        }
+      }
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9_]*$"
+      }
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "probability": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "只有校準後才可填；未校準請填 score"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "enum": [
+              "CANDIDATE",
+              "SUPPORTED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "candidate_ids": {
+            "minItems": 1
+          },
+          "matches": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "enum": [
+              "INSUFFICIENT",
+              "UNRESOLVED",
+              "NO_ERROR_OBSERVED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "candidate_ids": {
+            "maxItems": 0
+          },
+          "matches": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ku_id": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "enum": [
+              "INSUFFICIENT",
+              "UNRESOLVED"
+            ]
+          },
+          "ku_version": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ku_id": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "ku_version": {
+            "enum": [
+              "ku_v2"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

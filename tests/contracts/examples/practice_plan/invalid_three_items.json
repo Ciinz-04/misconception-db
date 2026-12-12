@@ -1,0 +1,35 @@
+{
+  "plan_id": "PP-0001",
+  "source_diagnosis_id": "DG-0001",
+  "mode": "TARGETED",
+  "budget": 2,
+  "pool_version": "0.1.0",
+  "items": [
+    {
+      "item_id": "IT-1",
+      "source": "targeted",
+      "origin": "local",
+      "template_id": "TPL-NEG-PAREN-01",
+      "target_rule_id": "EQ-07b",
+      "validation_ref": "VAL-IT-1"
+    },
+    {
+      "item_id": "IT-2",
+      "source": "targeted",
+      "origin": "local",
+      "template_id": "TPL-NEG-PAREN-01",
+      "target_rule_id": "EQ-07b",
+      "validation_ref": "VAL-IT-2"
+    },
+    {
+      "item_id": "IT-7",
+      "source": "targeted",
+      "origin": "local",
+      "template_id": "TPL-NEG-PAREN-01",
+      "target_rule_id": "EQ-07b",
+      "validation_ref": "VAL-IT-7"
+    }
+  ],
+  "fallback_reason": null,
+  "deadline": "2026-12-13T10:15:03+08:00"
+}

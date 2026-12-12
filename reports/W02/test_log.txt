@@ -5,3 +5,9 @@ W02 test log
 內建檢查（assert）：迷思明細 121 列；分類結果 131 列；目錄 118 條；差異帳淨 -3；KU 165 個且 ID 不重複；118 條目錄都有 KU 對應或標 unmapped；對應到的 ku_id 都存在於 KU v2
 輸出摘要：{"ku": 165, "candidates": 121, "class_rows": 131, "catalog": 118, "reconciliation_net": -3, "sources": 35, "mapped": 109, "unmapped": 9, "units": 29}
 失敗項：無
+
+2026-12-13 審定
+指令：python scripts/w02/apply_review_20261213.py <研究生審定 CSV> . ；python scripts/w02/apply_review_20261213_c.py .
+結束碼：0
+結果：目錄 120 條、166 列；mapped 110、unmapped 10；primary 110、secondary 46；全部 reviewed
+失敗項：無

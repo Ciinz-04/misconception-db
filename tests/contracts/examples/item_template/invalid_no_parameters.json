@@ -1,0 +1,26 @@
+{
+  "template_id": "TPL-NEG-PAREN-01",
+  "family_id": "FAM-NEG-PAREN",
+  "ku_id": "A-7-1-4",
+  "ku_version": "ku_v2",
+  "stem": "化簡 {a}x - ({b}x - {c})",
+  "parameters": {},
+  "domain": [
+    "a != b"
+  ],
+  "correct_solver": "solve_neg_paren",
+  "difficulty_tag": "easy",
+  "rule_predictors": [
+    {
+      "rule_id": "EQ-07b",
+      "rule_version": "0.1.0",
+      "predictor": "pred_eq07b"
+    },
+    {
+      "rule_id": "NG-04",
+      "rule_version": "0.1.0",
+      "predictor": "pred_ng04"
+    }
+  ],
+  "validator": "validate_linear_simplify"
+}

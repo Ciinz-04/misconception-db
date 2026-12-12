@@ -1,0 +1,16 @@
+{
+  "rule_id": "QE-03",
+  "version": "0.1.0",
+  "description": "(a+b)² = a²+b²",
+  "source_refs": [
+    "TH13",
+    "TH22"
+  ],
+  "category": "T2",
+  "trigger_spec": {
+    "description": "a、b 皆不為 0",
+    "old_rule": "(ab)² = a²b²（乘法的乘方可分配）"
+  },
+  "counterexamples": [],
+  "support_status": "catalog_candidate"
+}

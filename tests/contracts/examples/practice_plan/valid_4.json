@@ -1,0 +1,27 @@
+{
+  "plan_id": "PP-0004",
+  "source_diagnosis_id": "DG-0002",
+  "mode": "KU_ONLY",
+  "budget": 2,
+  "pool_version": "0.1.0",
+  "items": [
+    {
+      "item_id": "IT-5",
+      "source": "ordinary",
+      "origin": "shared",
+      "template_id": "TPL-ORD-01",
+      "target_rule_id": null,
+      "validation_ref": "VAL-IT-5"
+    },
+    {
+      "item_id": "IT-6",
+      "source": "ordinary",
+      "origin": "shared",
+      "template_id": "TPL-ORD-01",
+      "target_rule_id": null,
+      "validation_ref": "VAL-IT-6"
+    }
+  ],
+  "fallback_reason": null,
+  "deadline": "2026-12-13T10:15:03+08:00"
+}

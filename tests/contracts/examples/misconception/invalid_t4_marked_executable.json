@@ -1,0 +1,17 @@
+{
+  "rule_id": "TC-02",
+  "version": "0.1.0",
+  "description": "外心一定在三角形內部",
+  "source_refs": [
+    "TH17"
+  ],
+  "category": "T4",
+  "trigger_spec": {
+    "description": "鈍角或直角三角形"
+  },
+  "counterexamples": [],
+  "support_status": "executable",
+  "ku_refs": [
+    "S-9-8-1"
+  ]
+}

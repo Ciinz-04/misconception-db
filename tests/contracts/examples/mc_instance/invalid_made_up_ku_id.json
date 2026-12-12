@@ -1,0 +1,10 @@
+{
+  "instance_id": "A-7-1-4#EQ-07b",
+  "ku_id": "ALG-001",
+  "ku_version": "ku_v2",
+  "rule_id": "EQ-07b",
+  "rule_version": "0.1.0",
+  "step_desc": "去括號",
+  "step_id": null,
+  "validation_ref": "VAL-EQ-07b-0001"
+}

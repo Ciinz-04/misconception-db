@@ -1,0 +1,32 @@
+{
+  "template_id": "TPL-DIST-01",
+  "family_id": "FAM-DIST",
+  "ku_id": "A-7-1-4",
+  "ku_version": "ku_v2",
+  "parameters": {
+    "a": {
+      "type": "int",
+      "min": 2,
+      "max": 9
+    },
+    "c": {
+      "type": "int",
+      "min": 1,
+      "max": 9,
+      "exclude": [
+        0
+      ]
+    }
+  },
+  "domain": [],
+  "correct_solver": "solve_dist",
+  "difficulty_tag": "easy",
+  "rule_predictors": [
+    {
+      "rule_id": "EQ-07a",
+      "rule_version": "0.1.0",
+      "predictor": "pred_eq07a"
+    }
+  ],
+  "validator": "validate_linear_simplify"
+}

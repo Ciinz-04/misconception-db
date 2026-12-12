@@ -1,0 +1,170 @@
+{
+  "misconception/invalid_missing_rule_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "misconception/invalid_empty_rule_id.json": {
+    "validator": "pattern",
+    "path": "rule_id"
+  },
+  "misconception/invalid_unknown_category.json": {
+    "validator": "enum",
+    "path": "category"
+  },
+  "misconception/invalid_bad_version.json": {
+    "validator": "pattern",
+    "path": "version"
+  },
+  "misconception/invalid_t2_without_old_rule.json": {
+    "validator": "required",
+    "path": "trigger_spec"
+  },
+  "misconception/invalid_executable_without_counterexample.json": {
+    "validator": "minItems",
+    "path": "counterexamples"
+  },
+  "misconception/invalid_t4_marked_executable.json": {
+    "validator": "enum",
+    "path": "category"
+  },
+  "misconception/invalid_no_source.json": {
+    "validator": "minItems",
+    "path": "source_refs"
+  },
+  "mc_instance/invalid_missing_ku_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "mc_instance/invalid_unknown_ku_version.json": {
+    "validator": "enum",
+    "path": "ku_version"
+  },
+  "mc_instance/invalid_bad_rule_version.json": {
+    "validator": "pattern",
+    "path": "rule_version"
+  },
+  "mc_instance/invalid_made_up_ku_id.json": {
+    "validator": "pattern",
+    "path": "ku_id"
+  },
+  "mc_instance/invalid_step_id_missing_not_null.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "item_template/invalid_missing_template_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "item_template/invalid_unknown_difficulty.json": {
+    "validator": "enum",
+    "path": "difficulty_tag"
+  },
+  "item_template/invalid_unknown_ku_version.json": {
+    "validator": "enum",
+    "path": "ku_version"
+  },
+  "item_template/invalid_predictor_bad_rule_version.json": {
+    "validator": "pattern",
+    "path": "rule_predictors/0/rule_version"
+  },
+  "item_template/invalid_no_parameters.json": {
+    "validator": "minProperties",
+    "path": "parameters"
+  },
+  "attempt/invalid_missing_event_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "attempt/invalid_empty_learner_id.json": {
+    "validator": "minLength",
+    "path": "learner_id"
+  },
+  "attempt/invalid_unknown_status.json": {
+    "validator": "enum",
+    "path": "submission_status"
+  },
+  "attempt/invalid_timestamp_without_timezone.json": {
+    "validator": "pattern",
+    "path": "timestamp"
+  },
+  "attempt/invalid_blank_with_content.json": {
+    "validator": "maxItems",
+    "path": "raw_lines"
+  },
+  "attempt/invalid_missing_disguised_as_blank.json": {
+    "validator": "type",
+    "path": "raw_lines"
+  },
+  "attempt/invalid_unsubmitted_with_content.json": {
+    "validator": "type",
+    "path": "raw_lines"
+  },
+  "attempt/invalid_submitted_without_lines.json": {
+    "validator": "minItems",
+    "path": "raw_lines"
+  },
+  "attempt/invalid_submitted_without_quality.json": {
+    "validator": "type",
+    "path": "quality"
+  },
+  "diagnosis_event/invalid_missing_source_event_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "diagnosis_event/invalid_unknown_evidence_status.json": {
+    "validator": "enum",
+    "path": "evidence_status"
+  },
+  "diagnosis_event/invalid_unknown_ku_version.json": {
+    "validator": "enum",
+    "path": "ku_version"
+  },
+  "diagnosis_event/invalid_candidate_without_match.json": {
+    "validator": "minItems",
+    "path": "matches"
+  },
+  "diagnosis_event/invalid_no_ku_but_candidate.json": {
+    "validator": "enum",
+    "path": "evidence_status"
+  },
+  "diagnosis_event/invalid_insufficient_with_candidates.json": {
+    "validator": "maxItems",
+    "path": "candidate_ids"
+  },
+  "diagnosis_event/invalid_probability_out_of_range.json": {
+    "validator": "maximum",
+    "path": "probability"
+  },
+  "practice_plan/invalid_missing_plan_id.json": {
+    "validator": "required",
+    "path": ""
+  },
+  "practice_plan/invalid_unknown_mode.json": {
+    "validator": "enum",
+    "path": "mode"
+  },
+  "practice_plan/invalid_budget_three.json": {
+    "validator": "const",
+    "path": "budget"
+  },
+  "practice_plan/invalid_bad_pool_version.json": {
+    "validator": "pattern",
+    "path": "pool_version"
+  },
+  "practice_plan/invalid_three_items.json": {
+    "validator": "maxItems",
+    "path": "items"
+  },
+  "practice_plan/invalid_targeted_with_one_item.json": {
+    "validator": "minItems",
+    "path": "items"
+  },
+  "practice_plan/invalid_mixed_with_two_targeted.json": {
+    "validator": "maxContains",
+    "path": "items"
+  },
+  "practice_plan/invalid_fallback_without_reason.json": {
+    "validator": "enum",
+    "path": "fallback_reason"
+  }
+}

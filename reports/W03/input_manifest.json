@@ -1,0 +1,18 @@
+{
+  "week": "W03",
+  "inputs": [
+    {
+      "path": "Task4_Detailed_Weekly_Work_Plan_ZH_20261127.pdf",
+      "note": "R03 欄位定義（不放 repo）"
+    },
+    {
+      "path": "data/raw/ku/ku_v2/",
+      "note": "KU 例子，SHA256 見 ku_manifest.json"
+    },
+    {
+      "path": "P1.3_會考誘答紀錄.xlsx",
+      "sha256": "09e5c07dd05d4caffc7491109553e906a5946133e9a50f92df4b8c618adae8d5",
+      "note": "我的資料裡的最新版（含 11/27 研究生裁定）"
+    }
+  ]
+}

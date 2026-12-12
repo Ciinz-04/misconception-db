@@ -1,43 +1,62 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "item_template.schema.json",
+  "$id": "misconception-db/schemas/item_template/0.1.0",
   "title": "題目範本",
+  "x-contract-version": "0.1.0",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "template_id",
-    "instance_id",
-    "stem",
-    "params",
-    "answer",
-    "options"
+    "family_id",
+    "ku_id",
+    "ku_version",
+    "parameters",
+    "domain",
+    "correct_solver",
+    "rule_predictors",
+    "validator",
+    "difficulty_tag"
   ],
-  "additionalProperties": false,
   "properties": {
     "template_id": {
       "type": "string",
-      "pattern": "^IT-.+$"
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
     },
-    "instance_id": {
-      "type": "string"
+    "family_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "ku_id": {
+      "type": "string",
+      "pattern": "^[NASDFG]-\\d-\\d{1,2}-\\d{1,2}$"
+    },
+    "ku_version": {
+      "enum": [
+        "ku_v2"
+      ]
     },
     "stem": {
       "type": "string",
-      "description": "題幹，參數寫成 {a}、{b}"
+      "minLength": 1
     },
-    "params": {
+    "parameters": {
       "type": "object",
       "minProperties": 1,
       "additionalProperties": {
         "type": "object",
+        "additionalProperties": false,
         "required": [
-          "type"
+          "type",
+          "min",
+          "max"
         ],
         "properties": {
           "type": {
             "enum": [
               "int",
-              "fraction",
-              "decimal"
+              "fraction"
             ]
           },
           "min": {
@@ -47,46 +66,65 @@
             "type": "number"
           },
           "exclude": {
-            "type": "array"
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
           }
         }
       }
     },
-    "constraints": {
+    "domain": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       },
-      "description": "參數限制（須落在 trigger_conditions 內）"
+      "description": "參數之間的限制，例如 c != 0"
     },
-    "answer": {
+    "correct_solver": {
       "type": "string",
-      "description": "正確答案的公式"
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
     },
-    "options": {
+    "rule_predictors": {
       "type": "array",
-      "minItems": 4,
-      "maxItems": 4,
       "items": {
         "type": "object",
-        "required": [
-          "formula",
-          "mc_id"
-        ],
         "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "rule_version",
+          "predictor"
+        ],
         "properties": {
-          "formula": {
-            "type": "string"
+          "rule_id": {
+            "type": "string",
+            "pattern": "^(MC-(NUM|ALG|FUN|COO|GEO|STA|PRB|TRN)-\\d{3}|[A-Z]{2,3}-\\d{2}[a-z]?)$"
           },
-          "mc_id": {
-            "type": [
-              "string",
-              "null"
-            ],
-            "description": "正答填 null；誘答填產生它的迷思"
+          "rule_version": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+          },
+          "predictor": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
           }
         }
       }
+    },
+    "validator": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:#\\-]*$"
+    },
+    "difficulty_tag": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ]
     }
   }
 }

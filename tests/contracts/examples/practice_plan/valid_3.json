@@ -1,0 +1,10 @@
+{
+  "plan_id": "PP-0003",
+  "source_diagnosis_id": "DG-0003",
+  "mode": "FALLBACK_TEACHING",
+  "budget": 2,
+  "pool_version": "0.1.0",
+  "items": [],
+  "fallback_reason": "KU_UNKNOWN",
+  "deadline": "2026-12-13T10:15:03+08:00"
+}
