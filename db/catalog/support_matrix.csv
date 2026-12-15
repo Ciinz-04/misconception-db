@@ -4,9 +4,9 @@ EQ-02,5a 就是 5 和 a 放在一起，不是 5×a,T3,catalog_candidate,,,,
 EQ-03,照文字順序把數量關係翻成式子，運算接到錯的量上（「甲比乙貴 7 元」寫成 a−7；「學生是教授的 6 倍」寫成 6S=P）,T8,catalog_candidate,,,,
 EQ-05,式子和方程式是同一件事（有字母就是方程式；化簡就是解方程式）,T4,catalog_candidate,,,,
 EQ-06,不同字母的項也可以加在一起（3a+5b=8ab）,T1,catalog_candidate,,,,
-EQ-07a,括號外的數只要乘第一項,T1,catalog_candidate,,,,
-EQ-07b,括號前是負號，只要改第一項的符號,T1,catalog_candidate,,,,
-EQ-08a,移項時不用變號,T1,catalog_candidate,,,,
+EQ-07a,括號外的數只要乘第一項,T1,executable,EQ-07a,0.1.0,,engine/rules/representative.py；tests/unit/test_rules.py
+EQ-07b,括號前是負號，只要改第一項的符號,T1,executable,EQ-07b,0.1.0,,engine/rules/representative.py；tests/unit/test_rules.py
+EQ-08a,移項時不用變號,T1,executable,EQ-08a,0.1.0,,engine/rules/representative.py；tests/unit/test_rules.py
 EQ-08b,乘在係數上的數移到另一邊還是用乘,T1,catalog_candidate,,,,
 EQ-09,沒有移動的數也要變號,T1,catalog_candidate,,,,
 EQ-10a,方程式的解不能是 0,T4,catalog_candidate,,,,

@@ -1,0 +1,26 @@
+{
+  "week": "W04",
+  "inputs": [
+    {
+      "path": "db/catalog/ku_mapping.csv",
+      "sha256": "50bcf768512fda612dd8b9efc03aef0caea7004a9a5dd6183e30d62904b2d6cf"
+    },
+    {
+      "path": "db/catalog/candidates.csv",
+      "sha256": "b697e024004d9ee13cfdbccfe8277c132b1c1e653177d069e8ebcf9d0a6f5217"
+    },
+    {
+      "path": "db/catalog/reconciliation.csv",
+      "sha256": "fca02bddac86066f0f13ce40db47cf3faf7e22cbd7550e4c628a51158c8fb993"
+    },
+    {
+      "path": "sources/cap_exam/cap_distractors_111-115_linear_eq.csv",
+      "sha256": "aee8fe84deeee6af6d7842cdfc4a95538d3f21a7ca9cb59e5757cfdbdc4f6b5c"
+    },
+    {
+      "path": "schemas/misconception.schema.json",
+      "sha256": "0710b755f84fce086c3e5b9aafc709abbf882e70703c22a46f31ac01bf9212ac",
+      "note": "契約 v0.1.0"
+    }
+  ]
+}

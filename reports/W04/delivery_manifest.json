@@ -1,0 +1,53 @@
+{
+  "week": "W04",
+  "deliverables": [
+    {
+      "path": "engine/mathast.py",
+      "sha256": "f4562a806e3436137f072d33b880ca9f30858af046b957a1eace50df41ce4621"
+    },
+    {
+      "path": "engine/rules/__init__.py",
+      "sha256": "d3e75ced9272f3af5f198945fd5e64120fa925987f084a23d889fd5760fc9081"
+    },
+    {
+      "path": "engine/rules/base.py",
+      "sha256": "5f55ab46f7ce162fbe8b5f7d8e449f2d427d8b562188a1141e9638ff330bf87b"
+    },
+    {
+      "path": "engine/rules/representative.py",
+      "sha256": "a2515e946f463fccc9b4e727486edacb8e818d8b8be18bba884ba549c7055193"
+    },
+    {
+      "path": "tests/unit/test_rules.py",
+      "sha256": "0645857b401b5f309453034f7a1b21a1e241b9cdfeb70dcf9a2130cd2c2b8812"
+    },
+    {
+      "path": "tests/contracts/test_catalog.py",
+      "sha256": "b6a515d5837c3b3b5bde13edf9f6ed49e6f0b1979edbaeca73b9cba22867ae86"
+    },
+    {
+      "path": "db/catalog/catalog.jsonl",
+      "sha256": "ad59eeaa8c305808518e79a0b575d18a44512ee63de18b5a6a378d52108ec694"
+    },
+    {
+      "path": "db/catalog/support_matrix.csv",
+      "sha256": "56961f009e31144a124e865c0653eb6b76e9497a825485430c8e5b7bb4196ba8"
+    },
+    {
+      "path": "db/catalog/sources.csv",
+      "sha256": "a2dab2b91a21c3322dca9367cb66da9703beb77c4e2fc28d507b3dce47fa7f00"
+    },
+    {
+      "path": "scripts/w04/build_catalog.py",
+      "sha256": "4b366f55aef603b41e729f342a1e329b0b51c1b2fb1955b01cd2f4f9cc396ee8"
+    },
+    {
+      "path": "reports/W04/report.md",
+      "sha256": "314ec1b7e6a89af4891ee2d4474fb7e4f939d9139f01cdec584817deb96811d7"
+    },
+    {
+      "path": "reports/W04/test_log.txt",
+      "sha256": "be5ecc1831bf886c1d87d3c6ab268d3ec594c29e325ee523b1f816e517359cf0"
+    }
+  ]
+}
