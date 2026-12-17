@@ -1,0 +1,9 @@
+W05 test log
+預跑：2026-12-15，本機 VM（Python 3.10、sympy 1.14.0），替代執行器跑 tests/unit/test_quality_math.py
+結果：34 passed, 0 failed
+Mac 正式執行：
+指令：uv run pytest tests -q
+執行時間：2026-12-17（Mac，Python 3.12.15）
+結束碼：0
+結果：173 passed in 1.08s（smoke 4、契約 79、目錄 5、規則 51、品質與數學 34）
+失敗項：無

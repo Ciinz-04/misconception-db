@@ -7,7 +7,7 @@
     },
     {
       "path": "docs/environment.md",
-      "sha256": "583d82ef58b108d4f4157c8fc9ce9b2ee0df79b2f7e1afa80fe791366ba69e43"
+      "sha256": "4f35707d359428a72a99196329e8f6dde1962e1128cce30f584cf470a2923d9f"
     },
     {
       "path": "docs/scope.md",
@@ -19,7 +19,7 @@
     },
     {
       "path": "reports/W01/report.md",
-      "sha256": "0bac2d4114db7e2fb106aac1d266914ecb54f178298efa7c3c61d430a82152b7"
+      "sha256": "7468310f1126bcd603d5bc10876c8c4056115e05dc9bba107c62fcf7bb156d13"
     },
     {
       "path": "reports/W01/test_log.txt",

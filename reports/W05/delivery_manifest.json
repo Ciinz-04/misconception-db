@@ -1,0 +1,29 @@
+{
+  "week": "W05",
+  "deliverables": [
+    {
+      "path": "engine/quality.py",
+      "sha256": "07c48cd9099f50dcf01cd968d8c69cc33a03718dbc718044d3e79265ac57be2d"
+    },
+    {
+      "path": "engine/math_check.py",
+      "sha256": "81e5030b530aeeba9180a0a97152e6ea1f4406d6b49a7b93d8ab93e82d7cba35"
+    },
+    {
+      "path": "tests/unit/test_quality_math.py",
+      "sha256": "d8a1949526e55e0c2c9ed63497bf1e43129e972576a4df432acc4cd6fcfd784f"
+    },
+    {
+      "path": "docs/backlog.md",
+      "sha256": "a5a0f14b75ba2bab48ea3a4bf0f4478418e6431393f1cf83d3ef04e4e166aac5"
+    },
+    {
+      "path": "reports/W05/report.md",
+      "sha256": "fcca9136d28c76639c47d877468b85887d62e5329ce290f354e63b53d4e5e999"
+    },
+    {
+      "path": "reports/W05/test_log.txt",
+      "sha256": "784ff8389cbf8dd64aea1e98ecdac0ead5c5a8f0b2178012f1b343135f70bce2"
+    }
+  ]
+}

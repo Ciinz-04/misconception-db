@@ -1,0 +1,17 @@
+{
+  "week": "W05",
+  "inputs": [
+    {
+      "path": "engine/mathast.py",
+      "sha256": "f4562a806e3436137f072d33b880ca9f30858af046b957a1eace50df41ce4621"
+    },
+    {
+      "path": "engine/rules/representative.py",
+      "sha256": "a2515e946f463fccc9b4e727486edacb8e818d8b8be18bba884ba549c7055193"
+    },
+    {
+      "path": "schemas/attempt.schema.json",
+      "sha256": "ebe1ee5a33043cd2fb5b57e439487839fa8e3a7b0a01ea7fc5bde81b620705b6"
+    }
+  ]
+}

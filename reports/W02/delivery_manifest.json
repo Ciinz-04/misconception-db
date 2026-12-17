@@ -7,7 +7,7 @@
     },
     {
       "path": "db/catalog/sources.csv",
-      "sha256": "7b3c1c5ccab003ce296aafa8eb465c705ee9b9515cbabc9c2eab3aad7947c30e"
+      "sha256": "a2dab2b91a21c3322dca9367cb66da9703beb77c4e2fc28d507b3dce47fa7f00"
     },
     {
       "path": "db/catalog/reconciliation.csv",
@@ -23,7 +23,7 @@
     },
     {
       "path": "db/catalog/support_matrix.csv",
-      "sha256": "c5e838840e665cf1d939333d35150255bc3ffa8ba708749979cdb0e9a145530c"
+      "sha256": "56961f009e31144a124e865c0653eb6b76e9497a825485430c8e5b7bb4196ba8"
     },
     {
       "path": "db/catalog/trial_classification_20.csv",
@@ -55,7 +55,7 @@
     },
     {
       "path": "reports/W02/report.md",
-      "sha256": "057973126c656c28673f089b1c1d2c5d713bfe01013f971481c08dcc1f57388a"
+      "sha256": "c666a86eb19491fbb6b3ce0e7b4c3c54e514fa1f09ba75d526fdf37391946ce1"
     },
     {
       "path": "reports/W02/test_log.txt",
